@@ -2,6 +2,10 @@
 
 A modern, responsive, high-performance gym and fitness club website inspired by FitClub. Built with clean semantic HTML5, modern CSS3 (Flexbox, CSS Grid, Glassmorphism, CSS Custom Properties), and vanilla JavaScript.
 
+- **🌐 Live Demo (GitHub Pages):** [https://saurabh1616.github.io/fitclub-gym-website/](https://saurabh1616.github.io/fitclub-gym-website/)
+- **📦 GitHub Repository:** [https://github.com/Saurabh1616/fitclub-gym-website](https://github.com/Saurabh1616/fitclub-gym-website)
+- **⚡ Deploy to Vercel in 1-Click:** [Deploy with Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSaurabh1616%2Ffitclub-gym-website)
+
 ---
 
 ## ⚡ Features
