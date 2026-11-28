@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FITCLUB — Modern Fitness & Gym Club</title>
+  <meta name="description" content="Unleash your potential with FitClub Gym. Modern equipment, elite certified trainers, personalized workout plans, and high-energy group fitness classes." />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <div class="nav__logo">
+        <a href="#home">
+          <img src="images/logo.png" alt="FITCLUB Logo" />
+        </a>
+      </div>
+
+      <ul class="nav__links" id="nav-menu">
+        <li class="link"><a href="#home" class="active">Home</a></li>
+        <li class="link"><a href="#program">Program</a></li>
+        <li class="link"><a href="#classes">Classes</a></li>
+        <li class="link"><a href="#why-us">Why Us</a></li>
+        <li class="link"><a href="#pricing">Pricing</a></li>
+        <li class="link"><a href="#bmi">BMI Calculator</a></li>
+        <li class="link"><a href="#reviews">Reviews</a></li>
+        <li class="nav__mobile-cta"><button class="btn open-modal-btn" style="width: 100%; margin-top: 1rem;">Join Now</button></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="btn btn__header open-modal-btn" id="nav-join-btn" type="button">Join Now</button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" type="button">
+          <i class="ri-menu-4-line"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section__container header__container" id="home">
+    <div class="header__content">
+      <span class="bg__blur"></span>
+      <span class="bg__blur header__blur"></span>
+
+      <div class="header__badge">
+        <i class="ri-fire-fill"></i>
+        <span>BEST FITNESS IN THE TOWN</span>
+      </div>
+
+      <h1><span>MAKE</span> YOUR BODY SHAPE</h1>
+
+      <p>
+        Unleash your potential and embark on a journey towards a stronger, fitter, and more confident you. Sign up for <strong>Make Your Body Shape</strong> now and witness the incredible transformation your body is capable of!
+      </p>
+
+      <div class="header__cta">
+        <button class="btn open-modal-btn">Get Started <i class="ri-arrow-right-line"></i></button>
+        <a href="#program" class="btn btn--outline">Explore Programs</a>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="header__stats">
+        <div class="stat__item">
+          <h3>500+</h3>
+          <p>Active Members</p>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat__item">
+          <h3>50+</h3>
+          <p>Expert Coaches</p>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat__item">
+          <h3>25+</h3>
+          <p>Fitness Programs</p>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat__item">
+          <h3>98%</h3>
+          <p>Success Rate</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header__image">
+      <img src="images/header.png" alt="FitClub Athlete" />
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="section__container explore__container" id="program">
+    <div class="explore__header">
+      <div>
+        <h2 class="section__header">EXPLORE OUR PROGRAM</h2>
+        <p class="section__subheader">Tailored routines crafted to push limits and achieve real, lasting results.</p>
+      </div>
+      <div class="explore__nav">
+        <span id="prog-prev" title="Previous programs"><i class="ri-arrow-left-line"></i></span>
+        <span id="prog-next" title="Next programs"><i class="ri-arrow-right-line"></i></span>
+      </div>
+    </div>
+
+    <div class="explore__grid" id="explore-grid">
+      <div class="explore__card">
+        <span><i class="ri-boxing-fill"></i></span>
+        <h4>Strength Training</h4>
+        <p>Embrace the essence of strength as we delve into physical, mental, and functional muscle development.</p>
+        <a href="#pricing" class="explore__card-link">Join Now <i class="ri-arrow-right-line"></i></a>
+      </div>
+
+      <div class="explore__card">
+        <span><i class="ri-heart-pulse-fill"></i></span>
+        <h4>Physical Fitness</h4>
+        <p>A balanced range of cardio and stamina activities designed to elevate endurance and cardiovascular health.</p>
+        <a href="#pricing" class="explore__card-link">Join Now <i class="ri-arrow-right-line"></i></a>
+      </div>
+
+      <div class="explore__card">
+        <span><i class="ri-run-line"></i></span>
+        <h4>Fat Loss</h4>
+        <p>High-energy metabolic conditioning and smart guided training designed for maximum calorie burn.</p>
+        <a href="#pricing" class="explore__card-link">Join Now <i class="ri-arrow-right-line"></i></a>
+      </div>
+
+      <div class="explore__card">
+        <span><i class="ri-trophy-fill"></i></span>
+        <h4>Weight & Muscle Gain</h4>
+        <p>Hypertrophy-focused protocols and nutritional guidance to build lean muscle mass sustainably.</p>
+        <a href="#pricing" class="explore__card-link">Join Now <i class="ri-arrow-right-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Classes Section -->
+  <section class="section__container class__container" id="classes">
+    <div class="class__image">
+      <span class="bg__blur"></span>
+      <img src="images/class-1.jpg" alt="FitClub Class 1" class="class__img-1" />
+      <img src="images/class-2.jpg" alt="FitClub Class 2" class="class__img-2" />
+    </div>
+
+    <div class="class__content">
+      <span class="section__tag">FEATURED EXPERIENCE</span>
+      <h2 class="section__header">THE CLASS YOU WILL GET HERE</h2>
+      <p>
+        Led by our team of expert and motivational instructors, "The Class You Will Get Here" is a high-energy, results-driven session that combines a perfect blend of cardio, strength training, and functional exercises. Each class is carefully curated to keep you engaged and challenged, ensuring you maximize your fitness potential in every single rep.
+      </p>
+
+      <ul class="class__features">
+        <li><i class="ri-check-double-line"></i> Certified & passionate trainers guiding every movement</li>
+        <li><i class="ri-check-double-line"></i> Dynamic workout schedules to prevent plateaus</li>
+        <li><i class="ri-check-double-line"></i> Energetic group atmosphere with pulse-pounding music</li>
+      </ul>
+
+      <button class="btn open-modal-btn">Book A Free Trial</button>
+    </div>
+  </section>
+
+  <!-- Why Join Us Section -->
+  <section class="section__container join__container" id="why-us">
+    <h2 class="section__header">WHY JOIN US?</h2>
+    <p class="section__subheader">
+      Our diverse membership base creates a friendly and supportive community where you can always find encouragement.
+    </p>
+
+    <div class="join__image">
+      <img src="images/join.jpg" alt="FitClub Gym Environment" />
+      <div class="join__grid">
+        <div class="join__card">
+          <span><i class="ri-user-star-fill"></i></span>
+          <div class="join__card__content">
+            <h4>Personal Trainer</h4>
+            <p>Unlock your potential with expert one-on-one coaching.</p>
+          </div>
+        </div>
+
+        <div class="join__card">
+          <span><i class="ri-vidicon-fill"></i></span>
+          <div class="join__card__content">
+            <h4>Practice Sessions</h4>
+            <p>Guided form check and continuous progress assessment.</p>
+          </div>
+        </div>
+
+        <div class="join__card">
+          <span><i class="ri-building-line"></i></span>
+          <div class="join__card__content">
+            <h4>Good Management</h4>
+            <p>Supportive community, hygienic space, and premium gear.</p>
+          </div>
+        </div>
+
+        <div class="join__card">
+          <span><i class="ri-apps-2-fill"></i></span>
+          <div class="join__card__content">
+            <h4>Modern Equipments</h4>
+            <p>State-of-the-art machines and free weight stations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section__container price__container" id="pricing">
+    <h2 class="section__header">OUR PRICING PLAN</h2>
+    <p class="section__subheader">
+      Transparent, flexible memberships built to match your fitness commitment with zero hidden fees.
+    </p>
+
+    <div class="price__grid">
+      <!-- Basic Plan -->
+      <div class="price__card">
+        <div class="price__card__content">
+          <h4>Basic Plan</h4>
+          <h3>₹ 1,999 <span>/ month</span></h3>
+          <p><i class="ri-checkbox-circle-line"></i> Smart workout plan</p>
+          <p><i class="ri-checkbox-circle-line"></i> At-home guided workouts</p>
+          <p><i class="ri-checkbox-circle-line"></i> Locker & shower access</p>
+          <p class="inactive"><i class="ri-close-circle-line"></i> PRO Gym access</p>
+          <p class="inactive"><i class="ri-close-circle-line"></i> Personal trainer</p>
+        </div>
+        <button class="btn price__btn" data-plan="Basic Plan (₹1,999)">Join Now</button>
+      </div>
+
+      <!-- Weekly / Most Popular Plan -->
+      <div class="price__card price__card--popular">
+        <div class="price__badge">MOST POPULAR</div>
+        <div class="price__card__content">
+          <h4>Weekly Plan</h4>
+          <h3>₹ 3,999 <span>/ month</span></h3>
+          <p><i class="ri-checkbox-circle-line"></i> PRO Gym access</p>
+          <p><i class="ri-checkbox-circle-line"></i> Smart workout plan</p>
+          <p><i class="ri-checkbox-circle-line"></i> At-home workouts</p>
+          <p><i class="ri-checkbox-circle-line"></i> Group fitness classes</p>
+          <p class="inactive"><i class="ri-close-circle-line"></i> Dedicated personal coach</p>
+        </div>
+        <button class="btn price__btn btn--popular" data-plan="Weekly Plan (₹3,999)">Join Now</button>
+      </div>
+
+      <!-- Monthly / Elite Plan -->
+      <div class="price__card">
+        <div class="price__card__content">
+          <h4>Elite VIP Plan</h4>
+          <h3>₹ 5,999 <span>/ month</span></h3>
+          <p><i class="ri-checkbox-circle-line"></i> ELITE Gyms & All Classes</p>
+          <p><i class="ri-checkbox-circle-line"></i> PRO Gyms nationwide</p>
+          <p><i class="ri-checkbox-circle-line"></i> Smart workout plan</p>
+          <p><i class="ri-checkbox-circle-line"></i> 1-on-1 Personal Training</p>
+          <p><i class="ri-checkbox-circle-line"></i> Custom Nutrition & Diet Guide</p>
+        </div>
+        <button class="btn price__btn" data-plan="Elite VIP Plan (₹5,999)">Join Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive BMI Calculator Section -->
+  <section class="section__container bmi__container" id="bmi">
+    <div class="bmi__wrapper">
+      <div class="bmi__content">
+        <span class="section__tag">HEALTH METRICS</span>
+        <h2 class="section__header" style="text-align: left;">CALCULATE YOUR BMI</h2>
+        <p>
+          Body Mass Index (BMI) is a valuable indicator of healthy body composition. Use our instant calculator to discover your score and receive personalized workout advice.
+        </p>
+
+        <div class="bmi__chart">
+          <div class="bmi__chart-item">
+            <span class="dot underweight"></span>
+            <div>
+              <strong>Underweight</strong>
+              <small>&lt; 18.5</small>
+            </div>
+          </div>
+          <div class="bmi__chart-item">
+            <span class="dot normal"></span>
+            <div>
+              <strong>Normal</strong>
+              <small>18.5 – 24.9</small>
+            </div>
+          </div>
+          <div class="bmi__chart-item">
+            <span class="dot overweight"></span>
+            <div>
+              <strong>Overweight</strong>
+              <small>25.0 – 29.9</small>
+            </div>
+          </div>
+          <div class="bmi__chart-item">
+            <span class="dot obese"></span>
+            <div>
+              <strong>Obese</strong>
+              <small>&ge; 30.0</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bmi__form-card">
+        <h3>BMI Calculator</h3>
+        <form id="bmi-form">
+          <div class="bmi__input-group">
+            <label for="bmi-height">Height (cm)</label>
+            <input type="number" id="bmi-height" placeholder="e.g. 175" min="80" max="250" required />
+          </div>
+
+          <div class="bmi__input-group">
+            <label for="bmi-weight">Weight (kg)</label>
+            <input type="number" id="bmi-weight" placeholder="e.g. 70" min="20" max="300" required />
+          </div>
+
+          <button type="submit" class="btn" style="width: 100%;">Calculate BMI</button>
+        </form>
+
+        <div class="bmi__result" id="bmi-result" style="display: none;">
+          <div class="bmi__score" id="bmi-score">--</div>
+          <div class="bmi__status" id="bmi-status">Enter details above</div>
+          <p class="bmi__message" id="bmi-message"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Member Reviews Section -->
+  <section class="review" id="reviews">
+    <div class="section__container review__container">
+      <span><i class="ri-double-quotes-r"></i></span>
+
+      <div class="review__content">
+        <h4>MEMBER REVIEW</h4>
+        
+        <div class="review__slider" id="review-slider">
+          <!-- Slide 1 -->
+          <div class="review__slide active">
+            <p class="review__text">
+              "What truly sets this gym apart is their expert team of trainers. The trainers are knowledgeable, approachable, and genuinely invested in helping members achieve their fitness goals. They take the time to understand individual needs and create personalized workout plans, ensuring maximum results and safety."
+            </p>
+            <div class="review__rating">
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-half-fill"></i></span>
+            </div>
+            <div class="review__footer">
+              <div class="review__member">
+                <img src="images/member.jpg" alt="John Abraham" />
+                <div class="review__member__details">
+                  <h4>John Abraham</h4>
+                  <p>Actor & Athlete</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="review__slide">
+            <p class="review__text">
+              "Joining FitClub has been life-changing. From day one, the community was welcoming and the facilities are spotless. The fat loss program pushed me past plateaus I struggled with for years. I lost 14 kg in 4 months while gaining genuine strength!"
+            </p>
+            <div class="review__rating">
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+            </div>
+            <div class="review__footer">
+              <div class="review__member">
+                <img src="images/class-1.jpg" alt="Sarah Jenkins" style="object-fit: cover;" />
+                <div class="review__member__details">
+                  <h4>Sarah Jenkins</h4>
+                  <p>CrossFit Enthusiast</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="review__slide">
+            <p class="review__text">
+              "The equipment here is top tier. The trainers correct your form instantly and motivate you without intimidation. The vibe in the evening group classes is unbeatable — energetic, intense, and deeply rewarding."
+            </p>
+            <div class="review__rating">
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+              <span><i class="ri-star-fill"></i></span>
+            </div>
+            <div class="review__footer">
+              <div class="review__member">
+                <img src="images/class-2.jpg" alt="David Miller" style="object-fit: cover;" />
+                <div class="review__member__details">
+                  <h4>David Miller</h4>
+                  <p>Software Engineer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review__nav">
+          <span id="review-prev" title="Previous review"><i class="ri-arrow-left-line"></i></span>
+          <span id="review-next" title="Next review"><i class="ri-arrow-right-line"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section__container footer__container">
+    <span class="bg__blur"></span>
+    <span class="bg__blur footer__blur"></span>
+
+    <div class="footer__col">
+      <div class="footer__logo">
+        <img src="images/logo.png" alt="FITCLUB Logo" />
+      </div>
+      <p>
+        Take the first step towards a healthier, stronger you with our unbeatable training and pricing plans. Let's sweat, achieve, and conquer together!
+      </p>
+      <div class="footer__socials">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Company</h4>
+      <a href="#about">About Us</a>
+      <a href="#classes">Franchise</a>
+      <a href="#program">Partnership</a>
+      <a href="#why-us">Network</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Programs</h4>
+      <a href="#program">Strength Training</a>
+      <a href="#program">Fat Loss</a>
+      <a href="#program">Physical Fitness</a>
+      <a href="#program">Bodybuilding</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact & Legal</h4>
+      <a href="#home">FitClub Headquarters</a>
+      <a href="mailto:support@fitclubgym.com">support@fitclubgym.com</a>
+      <a href="#pricing">Terms & Conditions</a>
+      <a href="#pricing">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <div class="footer__bar">
+    Copyright &copy; 2026 FITCLUB. All rights reserved. Created with dedication to fitness.
+  </div>
+
+  <!-- Membership / Join Modal -->
+  <div class="modal" id="join-modal">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__dialog">
+      <button class="modal__close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal__header">
+        <span class="section__tag">GET STARTED</span>
+        <h3>Join FITCLUB Today</h3>
+        <p>Fill out this quick form and our coaches will get you set up with your free pass or membership!</p>
+      </div>
+
+      <form id="join-form" class="modal__form">
+        <div class="form__group">
+          <label for="member-name">Full Name *</label>
+          <input type="text" id="member-name" placeholder="John Doe" required />
+        </div>
+
+        <div class="form__group">
+          <label for="member-email">Email Address *</label>
+          <input type="email" id="member-email" placeholder="john@example.com" required />
+        </div>
+
+        <div class="form__group">
+          <label for="member-phone">Phone Number *</label>
+          <input type="tel" id="member-phone" placeholder="+91 98765 43210" required />
+        </div>
+
+        <div class="form__group">
+          <label for="member-plan">Selected Membership Plan</label>
+          <select id="member-plan">
+            <option value="Free Day Pass">Free 1-Day Trial Pass</option>
+            <option value="Basic Plan (₹1,999)">Basic Plan (₹1,999 / mo)</option>
+            <option value="Weekly Plan (₹3,999)" selected>Weekly Plan (₹3,999 / mo)</option>
+            <option value="Elite VIP Plan (₹5,999)">Elite VIP Plan (₹5,999 / mo)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Confirm & Claim Pass</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="ri-checkbox-circle-fill"></i>
+    <span id="toast-message">Welcome to FitClub! We'll contact you shortly.</span>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="main.js"></script>
+</body>
+</html>
